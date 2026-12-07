@@ -1,0 +1,90 @@
+{
+  "keyword baseline": {
+    "accuracy": 0.6043956043956044,
+    "per_label": {
+      "SUPPORTED": {
+        "precision": 0.6029411764705882,
+        "recall": 0.8913043478260869,
+        "f1": 0.719298245614035
+      },
+      "CONTRADICTED": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "NOT_FOUND": {
+        "precision": 0.6086956521739131,
+        "recall": 1.0,
+        "f1": 0.7567567567567568
+      }
+    },
+    "macro_f1": 0.49201833412359725,
+    "errors_caught": 0.4,
+    "exact_by_error_type": {
+      "date": "0/3",
+      "entity": "0/5",
+      "fabricated": "14/14",
+      "number": "0/12",
+      "polarity": "0/11"
+    },
+    "false_alarms": 5,
+    "confusion": {
+      "SUPPORTED": {
+        "NOT_FOUND": 5,
+        "SUPPORTED": 41
+      },
+      "CONTRADICTED": {
+        "SUPPORTED": 27,
+        "NOT_FOUND": 4
+      },
+      "NOT_FOUND": {
+        "NOT_FOUND": 14
+      }
+    }
+  },
+  "fact-checking agents (rules)": {
+    "accuracy": 0.9010989010989011,
+    "per_label": {
+      "SUPPORTED": {
+        "precision": 0.8979591836734694,
+        "recall": 0.9565217391304348,
+        "f1": 0.9263157894736843
+      },
+      "CONTRADICTED": {
+        "precision": 1.0,
+        "recall": 0.8064516129032258,
+        "f1": 0.8928571428571428
+      },
+      "NOT_FOUND": {
+        "precision": 0.7647058823529411,
+        "recall": 0.9285714285714286,
+        "f1": 0.8387096774193549
+      }
+    },
+    "macro_f1": 0.8859608699167273,
+    "errors_caught": 0.8888888888888888,
+    "exact_by_error_type": {
+      "date": "3/3",
+      "entity": "2/5",
+      "fabricated": "13/14",
+      "number": "11/12",
+      "polarity": "9/11"
+    },
+    "false_alarms": 2,
+    "confusion": {
+      "SUPPORTED": {
+        "SUPPORTED": 44,
+        "NOT_FOUND": 2
+      },
+      "CONTRADICTED": {
+        "CONTRADICTED": 25,
+        "NOT_FOUND": 2,
+        "SUPPORTED": 4
+      },
+      "NOT_FOUND": {
+        "NOT_FOUND": 13,
+        "SUPPORTED": 1
+      }
+    }
+  }
+}
