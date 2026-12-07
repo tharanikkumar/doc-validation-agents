@@ -1,0 +1,91 @@
+{"id": "HO-2026-04417#01", "case": "HO-2026-04417", "claim": "The insured, Daniel Ortiz, lives at 4812 Larkspur Lane in Austin, Texas.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#02", "case": "HO-2026-04417", "claim": "The loss was reported through the mobile app on 16 March 2026.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#03", "case": "HO-2026-04417", "claim": "The water damage occurred on 14 March 2026 while the insured was away.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#04", "case": "HO-2026-04417", "claim": "Mr. Ortiz turned off the main water valve when he discovered the water.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#05", "case": "HO-2026-04417", "claim": "The leak came from a failed braided supply line under the kitchen sink.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#06", "case": "HO-2026-04417", "claim": "About 640 square feet of engineered hardwood flooring was affected.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#07", "case": "HO-2026-04417", "claim": "The inspection found no mould growth.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#08", "case": "HO-2026-04417", "claim": "The mitigation invoice from ServiceMaster Restore was $3,200.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#09", "case": "HO-2026-04417", "claim": "The repair estimate prepared in Xactimate was $18,450.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#10", "case": "HO-2026-04417", "claim": "The insured stayed in a hotel for 9 nights, costing $1,620 in total.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#11", "case": "HO-2026-04417", "claim": "The claim was approved on 2 April 2026.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#12", "case": "HO-2026-04417", "claim": "The total amount paid on the claim was $22,270.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#13", "case": "HO-2026-04417", "claim": "A $1,000 deductible was applied to the payment.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#14", "case": "HO-2026-04417", "claim": "The supply line that failed was eleven years old.", "label": "SUPPORTED", "error_type": null}
+{"id": "HO-2026-04417#15", "case": "HO-2026-04417", "claim": "The repair estimate was $19,450.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "HO-2026-04417#16", "case": "HO-2026-04417", "claim": "The insured reported the loss on 14 March 2026.", "label": "CONTRADICTED", "error_type": "date"}
+{"id": "HO-2026-04417#17", "case": "HO-2026-04417", "claim": "The hotel stay lasted 12 nights.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "HO-2026-04417#18", "case": "HO-2026-04417", "claim": "Mould growth was found in the dining room drywall.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "HO-2026-04417#19", "case": "HO-2026-04417", "claim": "The continuous seepage exclusion applies to this loss.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "HO-2026-04417#20", "case": "HO-2026-04417", "claim": "The property was inspected by adjuster Rohan Das.", "label": "CONTRADICTED", "error_type": "entity"}
+{"id": "HO-2026-04417#21", "case": "HO-2026-04417", "claim": "The leak came from a cracked dishwasher hose.", "label": "CONTRADICTED", "error_type": "entity"}
+{"id": "HO-2026-04417#22", "case": "HO-2026-04417", "claim": "The total paid on the claim was $23,270.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "HO-2026-04417#23", "case": "HO-2026-04417", "claim": "The failed supply line was covered and replaced at the insurer's cost.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "HO-2026-04417#24", "case": "HO-2026-04417", "claim": "Subrogation was pursued against the plumber who installed the supply line.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "HO-2026-04417#25", "case": "HO-2026-04417", "claim": "Drying equipment ran for seven days.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "HO-2026-04417#26", "case": "HO-2026-04417", "claim": "The insured has held the policy with the company for seven years.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "HO-2026-04417#27", "case": "HO-2026-04417", "claim": "A plumber charged $350 to replace the supply line.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "HO-2026-04417#28", "case": "HO-2026-04417", "claim": "The insured's neighbour first noticed water coming from under the door.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "HO-2026-04417#29", "case": "HO-2026-04417", "claim": "The insured requested an appraisal because he disagreed with the estimate.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "HO-2026-04417#30", "case": "HO-2026-04417", "claim": "Contents such as rugs and a dining table were also damaged.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "PA-2026-88120#01", "case": "PA-2026-88120", "claim": "Kavya Menon's 2022 Honda Civic EX was rear-ended while stopped at a red light.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#02", "case": "PA-2026-88120", "claim": "The accident happened on 2 February 2026 at Peachtree Street and 10th Street in Atlanta.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#03", "case": "PA-2026-88120", "claim": "The other driver, Marcus Hill, was cited for following too closely.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#04", "case": "PA-2026-88120", "claim": "Two independent witnesses said the insured's car was stationary when it was hit.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#05", "case": "PA-2026-88120", "claim": "Liability was assessed at 100% against Marcus Hill.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#06", "case": "PA-2026-88120", "claim": "The other driver is insured by Cobalt Mutual.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#07", "case": "PA-2026-88120", "claim": "The initial repair estimate from Midtown Collision Center was $6,830.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#08", "case": "PA-2026-88120", "claim": "A supplement of $410 was approved for a hidden bracket.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#09", "case": "PA-2026-88120", "claim": "The total repair cost came to $7,240.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#10", "case": "PA-2026-88120", "claim": "The insured rented a car for 10 days at $38 per day.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#11", "case": "PA-2026-88120", "claim": "The urgent care bill of $640 was paid under Medical Payments coverage.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#12", "case": "PA-2026-88120", "claim": "The subrogation demand sent to Cobalt Mutual was for $8,260.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#13", "case": "PA-2026-88120", "claim": "The insured's $500 deductible was refunded on 16 March 2026.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#14", "case": "PA-2026-88120", "claim": "The vehicle was not a total loss.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#15", "case": "PA-2026-88120", "claim": "The claim was closed on 18 March 2026.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#16", "case": "PA-2026-88120", "claim": "The police report number is APD-26-01133.", "label": "SUPPORTED", "error_type": null}
+{"id": "PA-2026-88120#17", "case": "PA-2026-88120", "claim": "The total repair cost came to $7,420.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "PA-2026-88120#18", "case": "PA-2026-88120", "claim": "The accident happened on 12 February 2026.", "label": "CONTRADICTED", "error_type": "date"}
+{"id": "PA-2026-88120#19", "case": "PA-2026-88120", "claim": "The insured was cited for following too closely.", "label": "CONTRADICTED", "error_type": "entity"}
+{"id": "PA-2026-88120#20", "case": "PA-2026-88120", "claim": "Liability was split 50/50 between the two drivers.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "PA-2026-88120#21", "case": "PA-2026-88120", "claim": "The vehicle was declared a total loss.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "PA-2026-88120#22", "case": "PA-2026-88120", "claim": "The rental lasted 14 days.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "PA-2026-88120#23", "case": "PA-2026-88120", "claim": "The insured was diagnosed with a fractured wrist.", "label": "CONTRADICTED", "error_type": "entity"}
+{"id": "PA-2026-88120#24", "case": "PA-2026-88120", "claim": "Cobalt Mutual denied liability for the accident.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "PA-2026-88120#25", "case": "PA-2026-88120", "claim": "The urgent care bill was $460.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "PA-2026-88120#26", "case": "PA-2026-88120", "claim": "A bodily injury claim was made against the other driver.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "PA-2026-88120#27", "case": "PA-2026-88120", "claim": "The insured was driving at about 35 mph at the time of the collision.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "PA-2026-88120#28", "case": "PA-2026-88120", "claim": "The other driver was using his phone when the crash happened.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "PA-2026-88120#29", "case": "PA-2026-88120", "claim": "The insured chose to have OEM parts used for the repair.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "PA-2026-88120#30", "case": "PA-2026-88120", "claim": "Dashcam footage from the insured's car was reviewed.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "PA-2026-88120#31", "case": "PA-2026-88120", "claim": "The insured has a teenage driver listed on the policy.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "WC-2026-30561#01", "case": "WC-2026-30561", "claim": "Ravi Shankar is a warehouse associate at Northline Logistics in Columbus, Ohio.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#02", "case": "WC-2026-30561", "claim": "He hurt his lower back on 9 January 2026 lifting a 50-pound carton.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#03", "case": "WC-2026-30561", "claim": "A co-worker named Elena Brooks witnessed the incident.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#04", "case": "WC-2026-30561", "claim": "The employer reported the injury to the carrier on 12 January 2026.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#05", "case": "WC-2026-30561", "claim": "He was diagnosed with a lumbar strain at Riverside Occupational Health.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#06", "case": "WC-2026-30561", "claim": "X-rays showed no fracture.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#07", "case": "WC-2026-30561", "claim": "Eight physical therapy sessions were authorised.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#08", "case": "WC-2026-30561", "claim": "The requested MRI was denied as not medically necessary.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#09", "case": "WC-2026-30561", "claim": "The claim was accepted as compensable on 20 January 2026.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#10", "case": "WC-2026-30561", "claim": "His average weekly wage is $920.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#11", "case": "WC-2026-30561", "claim": "The temporary total disability rate is $613.33 per week.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#12", "case": "WC-2026-30561", "claim": "He was off work for 21 days.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#13", "case": "WC-2026-30561", "claim": "The first three days of disability were paid retroactively.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#14", "case": "WC-2026-30561", "claim": "He was released to light duty on 31 January 2026 with a 20-pound lifting restriction.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#15", "case": "WC-2026-30561", "claim": "He has not yet reached maximum medical improvement.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#16", "case": "WC-2026-30561", "claim": "The claim reserve is $9,500.", "label": "SUPPORTED", "error_type": null}
+{"id": "WC-2026-30561#17", "case": "WC-2026-30561", "claim": "The injury happened on 19 January 2026.", "label": "CONTRADICTED", "error_type": "date"}
+{"id": "WC-2026-30561#18", "case": "WC-2026-30561", "claim": "He was lifting a 70-pound carton when he was hurt.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "WC-2026-30561#19", "case": "WC-2026-30561", "claim": "The MRI was approved on 28 January 2026.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "WC-2026-30561#20", "case": "WC-2026-30561", "claim": "The claim was denied as not compensable.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "WC-2026-30561#21", "case": "WC-2026-30561", "claim": "His average weekly wage is $1,020.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "WC-2026-30561#22", "case": "WC-2026-30561", "claim": "He was off work for 35 days.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "WC-2026-30561#23", "case": "WC-2026-30561", "claim": "The treating doctor is Dr. Rahul Verma.", "label": "CONTRADICTED", "error_type": "entity"}
+{"id": "WC-2026-30561#24", "case": "WC-2026-30561", "claim": "Temporary partial disability is being paid because his light-duty wage is lower.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "WC-2026-30561#25", "case": "WC-2026-30561", "claim": "He has completed all eight therapy sessions.", "label": "CONTRADICTED", "error_type": "number"}
+{"id": "WC-2026-30561#26", "case": "WC-2026-30561", "claim": "X-rays showed a hairline fracture of the L4 vertebra.", "label": "CONTRADICTED", "error_type": "polarity"}
+{"id": "WC-2026-30561#27", "case": "WC-2026-30561", "claim": "Mr. Shankar had a previous back injury in 2021.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "WC-2026-30561#28", "case": "WC-2026-30561", "claim": "The employer has a written safe-lifting policy that was not followed.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "WC-2026-30561#29", "case": "WC-2026-30561", "claim": "A nurse case manager was assigned to the claim.", "label": "NOT_FOUND", "error_type": "fabricated"}
+{"id": "WC-2026-30561#30", "case": "WC-2026-30561", "claim": "He plans to hire an attorney if the MRI is not approved.", "label": "NOT_FOUND", "error_type": "fabricated"}
